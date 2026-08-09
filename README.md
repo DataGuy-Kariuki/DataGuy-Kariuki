@@ -45,7 +45,7 @@ Senior Data Analyst with 4+ years of experience in turning complex data into act
 
 ## 🌱 Projects & Contributions
 
-[🔗 Portfolio Website](https://dataguy-kariuki.github.io/Friday.com/)
+[🔗 Portfolio Website](reubenk.netlify.app)
 
 ## 📫 Let's Connect
 
