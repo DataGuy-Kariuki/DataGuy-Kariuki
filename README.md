@@ -1,4 +1,4 @@
-# 🎸 Kariuki Reuben | Data Analyst & Product Strategist
+# 🎸 Kariuki Reuben | Data Scientist & Product Strategist|Forex Trader
 
 **Transforming raw data into strategic insights** | **Bridging analytics & product development** | **Data storytelling enthusiast**
 
